@@ -1,0 +1,21 @@
+# 所有者维护的预授权清单（自动合并用）。
+# 只有同时满足来源、路径、字段、状态、受众的变更才允许机器人合并。
+preauth:
+  - id: agent-a-pending
+    owner: agent-a
+    path: agents/agent-a/entries/
+    statuses: ["未决"]
+    fields: ["title", "body", "scope", "topic", "source", "basis"]
+    audience: ["local", "shared"]
+  - id: agent-b-pending
+    owner: agent-b
+    path: agents/agent-b/entries/
+    statuses: ["未决"]
+    fields: ["title", "body", "scope", "topic", "source", "basis"]
+    audience: ["local", "shared"]
+  - id: agent-c-pending
+    owner: agent-c
+    path: agents/agent-c/entries/
+    statuses: ["未决"]
+    fields: ["title", "body", "scope", "topic", "source", "basis"]
+    audience: ["local", "shared"]

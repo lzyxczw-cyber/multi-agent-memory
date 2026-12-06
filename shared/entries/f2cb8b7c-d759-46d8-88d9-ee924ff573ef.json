@@ -1,0 +1,25 @@
+{
+  "id": "f2cb8b7c-d759-46d8-88d9-ee924ff573ef",
+  "version": 1,
+  "owner": "shared",
+  "audience": [
+    "shared"
+  ],
+  "source": {
+    "kind": "chat",
+    "ref": "示例会话",
+    "capturedAt": "2026-12-01T09:00:00.000Z"
+  },
+  "basis": {
+    "quote": "演示数据要脱敏",
+    "quoteMessageId": "demo-3",
+    "fromMessageId": null
+  },
+  "replaces": null,
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "title": "示例：对外演示只用脱敏数据",
+  "body": "【已定】客户演示与公开分享一律使用脱敏数据，不出现真实客户名与金额。",
+  "scope": "project:demo",
+  "status": "已定",
+  "topic": "数据安全"
+}

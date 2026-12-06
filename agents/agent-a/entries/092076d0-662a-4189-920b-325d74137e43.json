@@ -1,0 +1,25 @@
+{
+  "id": "092076d0-662a-4189-920b-325d74137e43",
+  "version": 1,
+  "owner": "agent-a",
+  "audience": [
+    "shared"
+  ],
+  "source": {
+    "kind": "chat",
+    "ref": "示例会话",
+    "capturedAt": "2026-12-01T09:00:00.000Z"
+  },
+  "basis": {
+    "quote": "术语要不要统一一下",
+    "quoteMessageId": "demo-4",
+    "fromMessageId": null
+  },
+  "replaces": null,
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "title": "示例：是否统一中英文术语表",
+  "body": "【未决】文档中英文混用，是否建立统一术语表并落到仓库，待确认。",
+  "scope": "project:docs",
+  "status": "未决",
+  "topic": "术语"
+}

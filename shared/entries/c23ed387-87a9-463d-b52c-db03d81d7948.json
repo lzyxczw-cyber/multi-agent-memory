@@ -1,0 +1,25 @@
+{
+  "id": "c23ed387-87a9-463d-b52c-db03d81d7948",
+  "version": 1,
+  "owner": "shared",
+  "audience": [
+    "shared"
+  ],
+  "source": {
+    "kind": "chat",
+    "ref": "示例会话",
+    "capturedAt": "2026-12-01T09:00:00.000Z"
+  },
+  "basis": {
+    "quote": "先给结论，别让我翻到最后",
+    "quoteMessageId": "demo-2",
+    "fromMessageId": null
+  },
+  "replaces": null,
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "title": "示例：报告先给结论再给数据",
+  "body": "【已定】对外报告固定结构：第一页给结论与建议，后面再放数据与推导。",
+  "scope": "project:report",
+  "status": "已定",
+  "topic": "报告结构"
+}

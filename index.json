@@ -1,0 +1,51 @@
+{
+  "generatedAt": "2026-12-06T12:50:39.789Z",
+  "counts": {
+    "total": 3,
+    "tombstones": 0,
+    "byStatus": {
+      "已定": 2,
+      "未决": 1
+    },
+    "byOwner": {
+      "shared": 2,
+      "agent-a": 1
+    }
+  },
+  "tombstones": [],
+  "entries": [
+    {
+      "id": "c23ed387-87a9-463d-b52c-db03d81d7948",
+      "title": "示例：报告先给结论再给数据",
+      "scope": "project:report",
+      "status": "已定",
+      "topic": "报告结构",
+      "owner": "shared",
+      "version": 1,
+      "updatedAt": "2026-12-01T09:00:00.000Z",
+      "path": "shared/entries/c23ed387-87a9-463d-b52c-db03d81d7948.json"
+    },
+    {
+      "id": "f2cb8b7c-d759-46d8-88d9-ee924ff573ef",
+      "title": "示例：对外演示只用脱敏数据",
+      "scope": "project:demo",
+      "status": "已定",
+      "topic": "数据安全",
+      "owner": "shared",
+      "version": 1,
+      "updatedAt": "2026-12-01T09:00:00.000Z",
+      "path": "shared/entries/f2cb8b7c-d759-46d8-88d9-ee924ff573ef.json"
+    },
+    {
+      "id": "092076d0-662a-4189-920b-325d74137e43",
+      "title": "示例：是否统一中英文术语表",
+      "scope": "project:docs",
+      "status": "未决",
+      "topic": "术语",
+      "owner": "agent-a",
+      "version": 1,
+      "updatedAt": "2026-12-01T09:00:00.000Z",
+      "path": "agents/agent-a/entries/092076d0-662a-4189-920b-325d74137e43.json"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Memory entry",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "body",
+    "scope",
+    "status",
+    "version",
+    "source",
+    "basis",
+    "owner",
+    "audience",
+    "updatedAt"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 64
+    },
+    "title": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 120
+    },
+    "body": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 12000
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 70
+    },
+    "status": {
+      "enum": [
+        "已定",
+        "未决",
+        "已明确否决"
+      ]
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "topic": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "audience": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "shared",
+          "project",
+          "local"
+        ]
+      },
+      "minItems": 1
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "kind",
+        "ref",
+        "capturedAt"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "manual",
+            "meeting",
+            "document",
+            "chat",
+            "agent",
+            "demo",
+            "github"
+          ]
+        },
+        "ref": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "capturedAt": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 40
+        },
+        "recordedAt": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 40
+        },
+        "recordedBy": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "basis": {
+      "type": "object",
+      "required": [
+        "quote"
+      ],
+      "properties": {
+        "quote": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "quoteMessageId": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "fromMessageId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 80
+        },
+        "mentioned": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 120
+        }
+      }
+    },
+    "replaces": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "updatedAt": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 40
+    }
+  },
+  "additionalProperties": false
+}
